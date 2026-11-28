@@ -11,7 +11,7 @@ export const products: Product[] = [
     icon: "book",
     art: "book-art",
     featured: true,
-    checkoutUrl: "https://go.hotmart.com/V10868340B",
+    checkoutUrl: "https://pay.hotmart.com/V108686340B",
   },
   {
     id: 1,
